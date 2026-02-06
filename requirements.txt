@@ -1,0 +1,13 @@
+# Browser automation (stealth)
+camoufox>=0.4.0
+camoufox-captcha>=0.1.0
+
+# Async HTTP
+aiohttp>=3.9.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# CLI
+click>=8.1.0

@@ -1,0 +1,12 @@
+{
+  "email": "your@email.com",
+  "password": "your_password",
+  "stealth": {
+    "enabled": true,
+    "min_delay_seconds": 1,
+    "max_delay_seconds": 3
+  },
+  "session_file": "data/sessions.json",
+  "tokens_file": "data/tokens.json",
+  "base_url": "https://acme-api.example.com"
+}
